@@ -1,0 +1,19 @@
+synth.npz added 2712
+synth_hw.npz added 3461
+synth_var.npz added 1254
+ep 0 loss 1.5103 t 142s
+ep 1 loss 0.8585 t 285s
+ep 2 loss 0.7745 t 425s
+ep 3 loss 0.7123 t 571s
+ep 4 loss 0.6878 t 722s
+ep 5 loss 0.6863 t 872s
+ep 6 loss 0.6601 t 1022s
+ep 7 loss 0.6470 t 1168s
+ep 8 loss 0.6442 t 1310s
+ep 9 loss 0.6337 t 1452s
+ep 10 loss 0.6275 t 1598s
+ep 11 loss 0.6210 t 1743s
+ep 12 loss 0.6163 t 1886s
+ep 13 loss 0.6143 t 2029s
+ep 14 loss 0.6127 t 2174s
+test pred dist [130 481 481 474 484 355 453 425 400 286 461 188 221 391 138]

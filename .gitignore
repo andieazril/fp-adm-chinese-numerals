@@ -1,0 +1,13 @@
+# font hasil unduhan / konversi (dibuat ulang otomatis oleh run_all.bat)
+fonts/
+hwfonts/
+hwfonts2/
+sysfonts/
+
+# cache dan file sementara
+norm_s*.npz
+predictions.csv
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
